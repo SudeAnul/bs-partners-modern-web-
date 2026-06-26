@@ -1,0 +1,6 @@
+{
+  "name": "B&S Partners",
+  "description": "B&S Partners Law Firm Redesign - Advanced Legal-Tech Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
